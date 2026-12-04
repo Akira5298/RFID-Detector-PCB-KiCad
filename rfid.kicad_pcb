@@ -1663,7 +1663,7 @@
 		(layer "B.Cu")
 		(uuid "07d7ce79-65e4-407a-bfc9-e0a5ca5eb5ef")
 		(at 22.75 67.025 180)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
 			(at 0 1.43 0)
@@ -1757,85 +1757,27 @@
 			(layer "B.SilkS")
 			(uuid "0ed9b3fa-3f33-47a5-a0f3-cd62f6569f7c")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "4ca41ee9-ac0f-47f6-91c3-cc945f354c80")
-		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "6cf7ec92-09bf-43d6-abdb-c35e57091f6f")
+			(uuid "0df8a6d9-32f9-4441-90b4-35ea8fa33d15")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "48c59127-afd7-4cc4-91ac-8b05ea520f0d")
-		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "ed186261-2661-45b3-be1a-027fc15abd53")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "8e33d0dd-9e92-429d-8bdc-7c807cc91d1e")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "49a0db7f-171f-438d-a5bd-72e6f27e401f")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "8b1fd7e8-8cba-4dbc-9f9d-02f9a6955c84")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1352f978-9f1e-4b62-a9ac-a2743fb1abe5")
+			(uuid "1d09fca3-cc6d-4533-8d21-d435da3e2277")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -1867,7 +1809,7 @@
 			(pintype "passive")
 			(uuid "d2d8be9c-aa36-437a-b5ab-03bdc498819a")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1883,7 +1825,7 @@
 		(layer "B.Cu")
 		(uuid "0ad036fe-6b1a-4179-91eb-bdc096537cfd")
 		(at 27.75 69.9125 90)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
 			(at 0 1.43 90)
@@ -1977,85 +1919,27 @@
 			(layer "B.SilkS")
 			(uuid "ac0743ff-e496-452e-a10f-f877ebd202b6")
 		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "080b43e1-1183-4471-ad05-54081f1b305d")
+			(uuid "c3d8711d-2e07-4911-8fae-539f6f33a1fd")
 		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "c789357e-be2e-492a-826a-e9f48c02005a")
-		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "c423df1e-f7ae-4963-8516-31e5b0d757c2")
-		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "bdb32faa-1e4f-424e-8ea2-d42cc5617c5c")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "145ad1e2-066f-44f4-b352-8c6084599556")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "495f033f-229b-4231-8a2f-e51bc69a5de4")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "3ac6ea83-b8d1-4866-8f0e-c762e6b36459")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1fbd69b4-cd34-466d-b720-ce1c8ff08535")
+			(uuid "092fbd14-1f24-46b7-9dfc-1ce9ceec5182")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -2087,7 +1971,7 @@
 			(pintype "passive")
 			(uuid "521add9a-ff11-40c4-9fd7-1203c0708de8")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2324,7 +2208,7 @@
 		(layer "B.Cu")
 		(uuid "1ee08bba-1811-4501-8d23-fe1b915d2127")
 		(at 26.75 66.1125 90)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
 			(at 0 1.43 90)
@@ -2418,85 +2302,27 @@
 			(layer "B.SilkS")
 			(uuid "cf26a69c-b33b-45f7-b6c5-7c4a289a595e")
 		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "1c4d099c-36e8-4db2-b192-9a1468a6381b")
+			(uuid "61219866-bd68-42f9-b32c-31e9752770ce")
 		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "83631766-32ce-4d74-b748-62c044536e24")
-		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "cb225f9a-bc57-4b48-b702-805499bcf57c")
-		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "a47bc942-2df2-4fa5-89d1-cc81c7273a5c")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "6a9832a5-3838-4c96-8e96-036fd6bc4e0a")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "474f2790-6153-443d-b582-ba0fa8cde7b0")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "a908fc48-7311-439c-9bb9-72177d1e249d")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9a56bb3b-80a4-45a4-b8e7-d95367d9dc41")
+			(uuid "113002c0-555c-4a10-a0bb-632213fbaf3e")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -2528,7 +2354,7 @@
 			(pintype "passive")
 			(uuid "c371da44-8753-47f0-b8c1-10644f6e5428")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3528,7 +3354,7 @@
 		(layer "B.Cu")
 		(uuid "7bee02cb-5514-4d23-a113-cd8ba1e11e93")
 		(at 22.6625 72.775 180)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R3"
 			(at 0 1.43 0)
@@ -3622,85 +3448,27 @@
 			(layer "B.SilkS")
 			(uuid "0ee22969-4112-480c-9151-50ebf886aa25")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "693fdf76-143c-4eb2-9fbc-177b28f75de4")
-		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "1f726bab-dfde-4732-a21b-e119862b5c1f")
+			(uuid "3783b68f-c8ad-4760-96e0-585a6ad3926e")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "be54b218-c660-489e-bca4-4c6b6fd01a38")
-		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "164ad686-74b2-4d79-8e9c-cdf30bc98ae5")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "5c7033b7-8d09-41be-9364-3564931e332a")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "4b521198-2017-4642-9cec-bf5b8a852e28")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "5be6325e-fcb6-41ab-ba07-56f4891393c7")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "0fb7f480-7b7f-4ec9-9651-7002860711a0")
+			(uuid "bb61c44c-fe70-4dee-a0c0-ade71ff59171")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -3732,7 +3500,7 @@
 			(pintype "passive")
 			(uuid "0bd3d29b-2490-4c5a-a849-b915a5ea7470")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4581,7 +4349,7 @@
 		(layer "B.Cu")
 		(uuid "9015590c-77b2-4f01-9772-4f91ef27ea75")
 		(at 61.9125 43 180)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R9"
 			(at 0 1.43 0)
@@ -4676,85 +4444,27 @@
 			(layer "B.SilkS")
 			(uuid "aee00e62-7314-436e-b8f2-506be73add42")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "8e459711-9cf0-4b76-a102-94c193829b84")
-		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "af704f4f-9c4f-4578-b247-00321b22a5d2")
+			(uuid "8ce1c488-7e54-4e8c-8b88-401e6d3874b0")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "6f7cd1d4-a22a-458a-bfbe-c6ebe7295686")
-		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "56241853-ae21-4459-b181-8e9ce2eb494b")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "bfc0ca64-a486-41bc-8829-e5ef2735fec0")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "23d853cf-6729-4dbe-b862-389b51f79528")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "306f093f-d63c-4f94-9168-cbbab54d98ce")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "f4ed88f0-9094-486b-b2c1-9f7bd91b49ca")
+			(uuid "07dbb3e7-7d5b-40a5-ba24-e9526ce767f1")
 		)
 		(fp_text user "${REFERENCE}"
 			(at -0.4125 2 0)
@@ -4786,7 +4496,7 @@
 			(pintype "passive")
 			(uuid "b6f629e3-6478-4347-bc21-1cf6334ced43")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5353,7 +5063,7 @@
 		(layer "B.Cu")
 		(uuid "93599d29-8006-4f04-901b-2540d78d13f9")
 		(at 24.4125 19.5 180)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
 			(at 0 1.43 0)
@@ -5446,85 +5156,27 @@
 			(layer "B.SilkS")
 			(uuid "7c073b7c-9a17-489a-aa7a-03344737dbf5")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "bee4393b-d9c2-4b3b-b344-5329b8e911b0")
-		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "11b35d43-9efb-4b45-9b9a-55846468c927")
+			(uuid "be68391c-0c51-4a06-9216-f63388159eb9")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "66bbe86a-2807-43b6-a8fc-55583001a0ba")
-		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "6a2b8f0d-ac05-4aba-b974-ed1b50028094")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "be020090-3143-468a-8f5b-13ed293c36d3")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "bc7771a2-e4e7-4bf8-8dc3-b01a54bb2186")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "4e498c00-c3aa-4741-aa8f-3a5026041997")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "e1497f9e-85d8-4bf0-a960-bddf11706cfe")
+			(uuid "9c213d45-5e28-4fe0-99e7-44d52479107c")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -5556,7 +5208,7 @@
 			(pintype "passive")
 			(uuid "02d77a97-8e65-4ee9-afc5-7e0386c1f254")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5572,7 +5224,7 @@
 		(layer "B.Cu")
 		(uuid "97fac9ce-fa8a-497c-865b-eb4d3a0de275")
 		(at 57.4125 43 180)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
 			(at 0 1.43 0)
@@ -5667,85 +5319,27 @@
 			(layer "B.SilkS")
 			(uuid "aa815384-0adf-4b58-8905-e0d4ac70631c")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "792af427-dd38-4472-ab9a-7379669d7d1f")
-		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "6811efbd-fdfd-478f-8d0a-cc51bd05924f")
+			(uuid "21b69f3e-04fb-4f92-8d4f-484601b2a71f")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "e2879d80-9012-4470-b3ea-f28f875926ba")
-		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "91a984be-2ce7-4dbc-b40b-68a0c9b4eb28")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "e015328a-94da-46e3-81ba-bba19758dcd3")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "bfe1ba4b-078d-4ff9-92a3-d4494310e882")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "2e874ad6-85c0-4c27-a147-eb4cbb52fff0")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "d4a349e3-f184-4e7f-9a29-ea69eb270154")
+			(uuid "41930a8d-3139-4e56-9d37-35973eade5d3")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -5777,7 +5371,7 @@
 			(pintype "passive")
 			(uuid "735d9d88-6265-4b9e-9f48-07b35a992282")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6472,7 +6066,7 @@
 		(layer "B.Cu")
 		(uuid "ae087ec0-7c8c-4405-9191-1e47b5e4896c")
 		(at 25.75 69.925 -90)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
 			(at 0 1.43 90)
@@ -6566,85 +6160,27 @@
 			(layer "B.SilkS")
 			(uuid "a7fc119c-7bc2-4fe7-ac5a-17bd459f3640")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "455b14c5-2f7f-4bed-9302-eedc73c25ad9")
-		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "823dfb28-20b3-4bd1-9716-8e61d8a3f155")
-		)
-		(fp_line
+		(fp_rect
 			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "5549470d-86a8-4bd5-8b8f-4c7074680546")
-		)
-		(fp_line
-			(start 1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "9b4d2671-dbf2-440c-9c70-e75691b2a068")
+			(uuid "445f8e2f-e17c-4e9a-97b4-af3e83c06f3b")
 		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "02002903-0d76-4f0a-b7a3-d8b805a8f7c3")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "33841d4e-2ca8-4b30-a578-6250ce38b4ce")
-		)
-		(fp_line
+		(fp_rect
 			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9c70a2c2-b84f-4387-9a7e-d153980ebd74")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "17f9a6a1-55e5-4769-bed3-caf58ca7c8fb")
+			(uuid "e36646c9-3717-453e-ab4f-9e1b511eb586")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -6676,7 +6212,7 @@
 			(pintype "passive")
 			(uuid "9ff99997-d5f2-4ec2-9f39-a8cb7ae95118")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7573,7 +7109,7 @@
 		(layer "B.Cu")
 		(uuid "c7f1cc0a-29f0-4490-ba50-9c87d7ee3d77")
 		(at 27.5875 57.75)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
 			(at 0 1.43 0)
@@ -7667,85 +7203,27 @@
 			(layer "B.SilkS")
 			(uuid "0e558f7f-fc39-4058-9e79-e78cb0137745")
 		)
-		(fp_line
+		(fp_rect
 			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "baf3fa95-6f59-43ed-96d1-d70cfae39c60")
-		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "b1230367-56d0-425c-9499-719d155fe5a7")
-		)
-		(fp_line
-			(start 1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "ade75527-f980-4cde-99ae-f78a97ebe577")
+			(uuid "4f79bc7f-7c2b-4474-8460-1a22b4373a6f")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "0a01b94b-f9d1-481a-97d7-b38da2d079b8")
-		)
-		(fp_line
+		(fp_rect
 			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "5bf24e52-77cc-4cc8-ac69-a93eb2043fd1")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "6f5728f4-3de4-4c47-9b26-f45c34f0cc78")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "16100916-9ee1-4be6-abca-d9abef93caaa")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "bda6da6f-cbaa-48bc-b6ff-131430415662")
+			(uuid "90c508ed-9cad-45d5-baae-445e431ef37a")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -7777,7 +7255,7 @@
 			(pintype "passive")
 			(uuid "96570c14-74ea-4f5b-807c-167f4b7e7466")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7793,7 +7271,7 @@
 		(layer "B.Cu")
 		(uuid "cb5ca7f9-13fd-4ad8-a8d3-b9b60da2bbec")
 		(at 18.9 75.275 180)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R2"
 			(at 0 1.43 0)
@@ -7887,85 +7365,27 @@
 			(layer "B.SilkS")
 			(uuid "067e5fac-d003-4a2c-9d20-8dc2ff7623ad")
 		)
-		(fp_line
-			(start 1.65 0.73)
-			(end -1.65 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "a4a0713a-53c5-4110-bf2f-794d6e4d9af1")
-		)
-		(fp_line
-			(start 1.65 -0.73)
+		(fp_rect
+			(start -1.65 -0.73)
 			(end 1.65 0.73)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "2100f2a0-73a9-4416-92c6-df1c1929907b")
+			(uuid "cd6d8e11-1332-466d-a918-840a85a4d0d6")
 		)
-		(fp_line
-			(start -1.65 0.73)
-			(end -1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "bdde08e0-ec19-4934-80a7-8e5063c7235b")
-		)
-		(fp_line
-			(start -1.65 -0.73)
-			(end 1.65 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "88b6e0a2-8f3b-4e18-8749-c24cce40b6ed")
-		)
-		(fp_line
-			(start 0.8 0.4125)
-			(end -0.8 0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "4c1aa123-12cb-42f1-b753-41a8e19d476e")
-		)
-		(fp_line
-			(start 0.8 -0.4125)
+		(fp_rect
+			(start -0.8 -0.4125)
 			(end 0.8 0.4125)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "5e6f4dd6-892d-4f5d-8184-7f44756de1c6")
-		)
-		(fp_line
-			(start -0.8 0.4125)
-			(end -0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "d73fd55b-6a73-40fd-8aaf-4ecce65a2bb0")
-		)
-		(fp_line
-			(start -0.8 -0.4125)
-			(end 0.8 -0.4125)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "5a8f2a13-b06e-41b2-92f8-e027bb7d10b0")
+			(uuid "58c77b81-047d-4a54-9304-82634c1b7bc3")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -7997,7 +7417,7 @@
 			(pintype "passive")
 			(uuid "1fce8c37-d2ce-4068-8247-8426b56aa306")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
