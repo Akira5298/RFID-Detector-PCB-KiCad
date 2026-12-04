@@ -10394,6 +10394,14 @@
 		(net 21)
 		(uuid "298d2b34-87f9-475c-a323-44ed932290e3")
 	)
+	(segment
+		(start 89 63)
+		(end 23.5 77.3)
+		(width 0.25)
+		(layer "B.Cu")
+		(net 11)
+		(uuid "63658bb6-b9be-473b-8fb2-632d4f115291")
+	)
 	(zone
 		(net 1)
 		(net_name "VCC")
