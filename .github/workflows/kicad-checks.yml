@@ -118,6 +118,15 @@ jobs:
           } > reports/filled-zone-diagnostic-status.txt
           cat reports/filled-zone-diagnostic-status.txt
 
+      - name: Capture stock library definitions
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p reports
+          cp /usr/share/kicad/footprints/Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod reports/
+          cp /usr/share/kicad/symbols/Device.kicad_sym reports/
+          dpkg-query -W kicad kicad-footprints kicad-symbols > reports/library-versions.txt
+
       - name: Upload check reports
         if: always()
         uses: actions/upload-artifact@v4
