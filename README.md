@@ -97,17 +97,3 @@ The project can also be checked without a local KiCad installation:
 4. Review `erc.txt`, `drc.txt`, and `status.txt`.
 
 The workflow installs KiCad and its standard libraries, runs ERC and DRC with schematic parity, and captures copper-fill diagnostics. Reports are uploaded even when violations cause the workflow to fail. These checks verify design-rule compliance, not physical RFID detection performance.
-
-## Remaining engineering work
-
-- Resolve the outstanding footprint and schematic warnings and review ignored checks.
-- Verify component datasheets, pin mappings, footprints, mechanical clearances, and power requirements.
-- Validate the printed antenna's inductance, resistance, resonance, RF sensitivity, copper keepouts, and interaction with nearby traces and ground planes.
-- Prepare and inspect Gerber, drill, and bill-of-materials files before fabrication.
-- Develop or validate firmware and test an assembled prototype before claiming functional RFID detection.
-
-The spiral antenna is an exploratory replacement footprint, not a laboratory-validated antenna. No physical prototype, validated firmware, or measured RFID detection performance is included. See [Design status](docs/DESIGN-STATUS.md) for the engineering checklist; the verification figures above supersede earlier draft-stage results.
-
-## Origin and attribution
-
-This project originated from a PCB layout teaching exercise using starter circuit and component-library materials. It documents the resulting student KiCad design and subsequent layout, routing, library, and automated verification improvements. It is not presented as an independently developed or manufacturing-verified RFID product. The original laboratory handout is not redistributed. Public redistribution of course or third-party materials remains subject to their applicable permissions and licensing terms.
