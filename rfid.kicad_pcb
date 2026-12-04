@@ -341,8 +341,48 @@
 				(type default)
 			)
 			(fill none)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "6c338fef-619e-462b-a159-448358b2a393")
+		)
+		(fp_line
+			(start -1.6 -4.75)
+			(end 1.6 -4.75)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "e38144a5-aeda-497d-a2cd-073769b5332d")
+		)
+		(fp_line
+			(start 4.75 -1.6)
+			(end 4.75 1.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c023e6ae-28cd-469f-8e31-6d54d7b1f9f9")
+		)
+		(fp_line
+			(start 1.6 4.75)
+			(end -1.6 4.75)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "965f09c6-3c7d-4f58-8a8e-aa990d96d664")
+		)
+		(fp_line
+			(start -4.75 1.6)
+			(end -4.75 -1.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "5c9a659a-d176-462c-89db-9df70d4dcc8d")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 2.5 0)
@@ -704,8 +744,58 @@
 				(type default)
 			)
 			(fill none)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "480033c6-5c3b-4c01-a07a-928572b56c24")
+		)
+		(fp_line
+			(start -24.85 -12.65)
+			(end 24.85 -12.65)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "dedea73c-6362-4928-9250-e3a3854392bb")
+		)
+		(fp_line
+			(start -24.85 -12.65)
+			(end -24.85 12.65)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "0a77ee5b-d6e1-4040-ae00-a9c3f18d22f8")
+		)
+		(fp_line
+			(start 24.85 -12.65)
+			(end 24.85 12.65)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "cd981f4b-1850-47c7-b475-0dae1f6da572")
+		)
+		(fp_line
+			(start -24.85 12.65)
+			(end -7 12.65)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "a22f4680-c5f0-4f49-8ffd-fcc795367924")
+		)
+		(fp_line
+			(start 7 12.65)
+			(end 24.85 12.65)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "29443ddf-159c-4632-ac66-647d611250ec")
 		)
 		(fp_rect
 			(start 0 -13.5)
@@ -1546,7 +1636,7 @@
 		)
 		(pad "1" smd rect
 			(at -2.5 1.175 180)
-			(size 1.2 1.6)
+			(size 1.2 1.4)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(net 8 "unconnected-(SW1-Pad1)")
 			(pintype "passive+no_connect")
@@ -1562,7 +1652,7 @@
 		)
 		(pad "3" smd rect
 			(at 2.5 1.175 180)
-			(size 1.2 1.6)
+			(size 1.2 1.4)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(net 1 "VCC")
 			(pintype "passive")
