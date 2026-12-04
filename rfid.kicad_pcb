@@ -10362,6 +10362,38 @@
 		(uuid "0a63d4df-5ba9-4a69-984d-842b11004cbd")
 	)
 
+	(segment
+		(start 28.5 57.75)
+		(end 29.5 56.5)
+		(width 0.25)
+		(layer "B.Cu")
+		(net 21)
+		(uuid "7a08ae06-3526-4e84-837e-bcfefac077ff")
+	)
+	(segment
+		(start 29.5 56.5)
+		(end 60 48.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net 21)
+		(uuid "66692eb8-052c-4b78-869b-eb73124a0483")
+	)
+	(segment
+		(start 60 48.75)
+		(end 66.7 42.1)
+		(width 0.25)
+		(layer "F.Cu")
+		(net 21)
+		(uuid "ed846451-e266-48b2-8975-5fe2b1e92858")
+	)
+	(via
+		(at 29.5 56.5)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net 21)
+		(uuid "298d2b34-87f9-475c-a323-44ed932290e3")
+	)
 	(zone
 		(net 1)
 		(net_name "VCC")
