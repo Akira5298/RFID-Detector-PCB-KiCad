@@ -1,0 +1,15 @@
+# KiCad working files and autosaves
+*.kicad_prl
+*.bak
+*-backups/
+_autosave-*
+*~
+*.lck
+fp-info-cache*
+Thumbs.db
+.DS_Store
+
+# KiCad and other tool generated outputs
+*.kicad_wks-bak
+Gerber/
+reports/
