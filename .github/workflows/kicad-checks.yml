@@ -1,5 +1,5 @@
 name: KiCad Design Checks
-run-name: "KiCad verification - Step 4C zone refill diagnostic"
+run-name: "KiCad verification - Step 5F filled-zone capture"
 
 # Manually check schematic and PCB files without installing KiCad locally.
 on:
@@ -80,6 +80,43 @@ jobs:
           if [[ ! -s reports/drc.txt ]]; then
             echo 'DRC report was not created; consult drc-console.log' > reports/drc.txt
           fi
+
+      # Diagnostic only: capture the *actual KiCad-generated* filled polygons.
+      # This changes the CI working copy temporarily but does not commit or push.
+      # The normal post-refill DRC above remains the source of truth for counts.
+      - name: Capture filled-zone board geometry for GND diagnosis
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p reports
+          if [[ ! -s rfid.kicad_pcb ]]; then
+            echo "PCB file unavailable; could not save filled zones." > reports/filled-zone-diagnostic-status.txt
+            exit 0
+          fi
+          cp rfid.kicad_pcb reports/rfid-original-before-save.kicad_pcb
+          set +e
+          # KiCad 10 supports --save-board together with --refill-zones.
+          # Run on the checkout working copy so project-relative libraries resolve.
+          # We restore the original board immediately after copying the result.
+          kicad-cli pcb drc --refill-zones --save-board --schematic-parity \
+            -o reports/drc-saved-fill.txt rfid.kicad_pcb \
+            > reports/drc-saved-fill-console.log 2>&1
+          saved_status=$?
+          set -e
+          cp rfid.kicad_pcb reports/rfid-filled-for-analysis.kicad_pcb
+          cp reports/rfid-original-before-save.kicad_pcb rfid.kicad_pcb
+          original_count=$(grep -c 'filled_polygon' reports/rfid-original-before-save.kicad_pcb || true)
+          filled_count=$(grep -c 'filled_polygon' reports/rfid-filled-for-analysis.kicad_pcb || true)
+          {
+            echo "KiCad --refill-zones --save-board exit status: $saved_status"
+            echo "Filled polygons in source: $original_count"
+            echo "Filled polygons in saved diagnostic board: $filled_count"
+            echo "Original repository board restored after diagnostic: yes"
+            if [[ "$filled_count" -le "$original_count" ]]; then
+              echo "WARNING: The diagnostic board may not contain newly saved zone fills; check the console log."
+            fi
+          } > reports/filled-zone-diagnostic-status.txt
+          cat reports/filled-zone-diagnostic-status.txt
 
       - name: Upload check reports
         if: always()
