@@ -10263,6 +10263,15 @@
 		(net 20)
 		(uuid "9f9b5962-e20b-411c-869c-3f5d15104cca")
 	)
+	(segment
+		(start 95 19.6)
+		(end 78 19.6)
+		(width 0.5)
+		(layer "B.Cu")
+		(net 2)
+		(uuid "0a63d4df-5ba9-4a69-984d-842b11004cbd")
+	)
+
 	(zone
 		(net 1)
 		(net_name "VCC")
