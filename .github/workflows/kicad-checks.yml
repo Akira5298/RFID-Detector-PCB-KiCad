@@ -1,4 +1,5 @@
 name: KiCad Design Checks
+run-name: "KiCad verification - Step 3C stock libraries"
 
 # Manually check schematic and PCB files without installing KiCad locally.
 on:
@@ -12,14 +13,36 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Install KiCad with ERC and DRC CLI
+      - name: Install KiCad 10 and verify libraries (Step 3C)
         shell: bash
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y software-properties-common
           sudo add-apt-repository -y ppa:kicad/kicad-10.0-releases
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends kicad
+          # Include the stock symbol/footprint libraries; --no-install-recommends omits them.
+          sudo apt-get install -y --no-install-recommends kicad kicad-symbols kicad-footprints
+          dpkg-query -W kicad kicad-symbols kicad-footprints
+          test -s /usr/share/kicad/symbols/power.kicad_sym
+          test -d /usr/share/kicad/footprints/Capacitor_SMD.pretty
+          # A headless CI runner has never launched the KiCad GUI, so the global
+          # library tables have not been copied into the user config directory.
+          # KiCad resolves Device:, power:, Resistor_SMD:, etc. through these tables.
+          kicad_major="$(kicad-cli version | cut -d. -f1)"
+          config_dir="$HOME/.config/kicad/$kicad_major.0"
+          mkdir -p "$config_dir"
+          for table in sym-lib-table fp-lib-table; do
+            test -s "/usr/share/kicad/template/$table" || {
+              echo "::error::Missing KiCad stock library table: $table"; exit 1;
+            }
+            cp "/usr/share/kicad/template/$table" "$config_dir/$table"
+          done
+          test -s /usr/share/kicad/symbols/Device.kicad_sym
+          test -s /usr/share/kicad/symbols/Diode.kicad_sym
+          test -s /usr/share/kicad/symbols/Mechanical.kicad_sym
+          test -d /usr/share/kicad/footprints/Resistor_SMD.pretty
+          test -d /usr/share/kicad/footprints/MountingHole.pretty
+          echo "Stock symbol and footprint library tables initialised in $config_dir"
           kicad-cli version
           # Fail immediately if the installed CLI cannot run these checks.
           kicad-cli sch erc --help >/dev/null
