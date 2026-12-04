@@ -8437,7 +8437,7 @@
 	      (gr_line (start 23.6000 22.2000) (end 21.0000 22.2000) (width 0.2000))
 	      (gr_line (start 21.0000 22.2000) (end 21.0000 20.0000) (width 0.2000))
 	      (gr_line (start 21.0000 20.0000) (end 21.5000 20.3500) (width 0.2000))
-	      (gr_line (start 21.5000 20.3500) (end 22.3000 20.9000) (width 0.2000))
+	      (gr_line (start 21.5000 20.3500) (end 21.7640 20.5320) (width 0.2000))
 	    )
 	    (net 21 "Net-(L1-Pad1)")
 	    (pintype "passive")
@@ -8453,7 +8453,7 @@
 	  )
 	  (pad "2" thru_hole circle
 	    (at 0 0)
-	    (size 0.8 0.8)
+	    (size 1.5 1.5)
 	    (drill 0.4)
 	    (layers "*.Cu" "*.Mask")
 	    (net 11 "Net-(D1-A)")
