@@ -735,7 +735,7 @@
 		(path "/7b281477-06ed-40c4-90ca-601acf3832bb")
 		(sheetname "Root")
 		(sheetfile "rfid.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(fp_rect
 			(start -24.85 -12.65)
 			(end 24.85 12.65)
@@ -8299,7 +8299,7 @@
 	)
 	(segment
 		(start 25.9125 37.77)
-		(end 25.58 37.77)
+		(end 25.55 37.75)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 6)
