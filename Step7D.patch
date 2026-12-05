@@ -1,0 +1,34 @@
+--- a/rfid.kicad_pcb
++++ b/rfid.kicad_pcb
+@@ -2622,13 +2622,13 @@
+ 		)
+ 		(fp_poly
+ 			(pts
+-				(xy -2.6 2.47) (xy -2.84 2.8) (xy -2.36 2.8) (xy -2.6 2.47)
++				(xy -2.6 2.47) (xy -2.84 2.8) (xy -2.36 2.8)
+ 			)
+ 			(stroke
+ 				(width 0.12)
+ 				(type solid)
+ 			)
+-			(fill solid)
++			(fill yes)
+ 			(layer "B.SilkS")
+ 			(uuid "d1a0b8eb-d2b6-4025-a087-ed513a20f8f6")
+ 		)
+@@ -2754,13 +2754,13 @@
+ 		)
+ 		(fp_poly
+ 			(pts
+-				(xy -0.975 2.45) (xy 1.95 2.45) (xy 1.95 -2.45) (xy -1.95 -2.45) (xy -1.95 1.475) (xy -0.975 2.45)
++				(xy -0.975 2.45) (xy 1.95 2.45) (xy 1.95 -2.45) (xy -1.95 -2.45) (xy -1.95 1.475)
+ 			)
+ 			(stroke
+ 				(width 0.1)
+ 				(type solid)
+ 			)
+-			(fill none)
++			(fill no)
+ 			(layer "B.Fab")
+ 			(uuid "01f60a38-37d6-40dd-a9b1-6f29c010fbcc")
+ 		)
