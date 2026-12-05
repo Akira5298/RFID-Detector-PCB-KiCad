@@ -1600,8 +1600,8 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -6.985 90)
-					(length 3.81)
+					(at 0 -7.62 90)
+					(length 4.445)
 					(name "V-"
 						(effects
 							(font
@@ -1654,8 +1654,8 @@
 					)
 				)
 				(pin power_in line
-					(at 0 6.985 270)
-					(length 3.81)
+					(at 0 7.62 270)
+					(length 4.445)
 					(name "V+"
 						(effects
 							(font
@@ -2537,12 +2537,6 @@
 		(uuid "8ca4867c-844f-4d76-9749-42ccdd2283b0")
 	)
 	(junction
-		(at 217.17 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9045c7e4-e4f0-4311-ba83-e919c6d2af83")
-	)
-	(junction
 		(at 144.78 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2585,12 +2579,6 @@
 		(uuid "cb5e6382-cc86-4187-9a56-702d96821c31")
 	)
 	(junction
-		(at 170.18 38.735)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc8830b0-cbd8-48d9-acfb-adca1c8cd765")
-	)
-	(junction
 		(at 144.78 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2601,12 +2589,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5b48d79-3bc2-433b-9b29-b60caef418fc")
-	)
-	(junction
-		(at 170.18 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d73e8b1f-4ba6-4e44-bfd5-f086b630c2ce")
 	)
 	(junction
 		(at 77.47 101.6)
@@ -2635,16 +2617,6 @@
 	(no_connect
 		(at 76.2 96.52)
 		(uuid "75e7354d-4b17-4eb9-b0f3-e80f999eba39")
-	)
-	(wire
-		(pts
-			(xy 170.18 38.735) (xy 170.18 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "047c6d57-93b3-48d7-9a41-ebc53e1af63c")
 	)
 	(wire
 		(pts
@@ -2745,16 +2717,6 @@
 			(type default)
 		)
 		(uuid "1838f410-ef2d-4b61-bf6c-941c9e816b74")
-	)
-	(wire
-		(pts
-			(xy 170.18 72.39) (xy 177.8 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1853415f-01df-42cf-9ee6-b91d7b7fd565")
 	)
 	(wire
 		(pts
@@ -3148,16 +3110,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 130.81) (xy 217.17 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "643b54a5-7036-435a-b61f-fd27c1c77101")
-	)
-	(wire
-		(pts
 			(xy 232.41 102.87) (xy 232.41 107.95)
 		)
 		(stroke
@@ -3238,7 +3190,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 52.705) (xy 170.18 72.39)
+			(xy 170.18 53.34) (xy 170.18 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3325,16 +3277,6 @@
 			(type solid)
 		)
 		(uuid "8a7d45e2-1f9d-48e9-aa71-50dad95beda6")
-	)
-	(wire
-		(pts
-			(xy 45.72 72.39) (xy 67.31 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b098f8b-f733-4bf3-afde-ae707fb43a56")
 	)
 	(wire
 		(pts
@@ -3428,7 +3370,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 36.83) (xy 170.18 38.735)
+			(xy 170.18 36.83) (xy 170.18 38.1)
 		)
 		(stroke
 			(width 0)

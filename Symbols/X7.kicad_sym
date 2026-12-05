@@ -765,8 +765,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -6.985 90)
-				(length 3.81)
+				(at 0 -7.62 90)
+				(length 4.445)
 				(name "V-"
 					(effects
 						(font
@@ -819,8 +819,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 6.985 270)
-				(length 3.81)
+				(at 0 7.62 270)
+				(length 4.445)
 				(name "V+"
 					(effects
 						(font
