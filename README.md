@@ -122,7 +122,3 @@ The workflow installs KiCad and its standard libraries, runs ERC and DRC with sc
 The rule checks establish consistency with the configured KiCad checks, not electrical functionality or fabrication readiness. The proposed antenna requires RF analysis and tuning; LCD model compatibility, component ratings, battery current capability, mechanical fit and fabrication constraints need independent review. Firmware and physical prototype testing are not included.
 
 See [Design status](docs/DESIGN-STATUS.md) for the remaining engineering checklist.
-
-## Origin and attribution
-
-This work originated from a PCB layout teaching exercise with starter circuit and component-library materials. This repository documents the resulting student KiCad design and subsequent exploratory modifications, routing and verification work, not an independently developed or manufacturing-verified RFID product. The original laboratory handout is not redistributed here. Confirm permission to redistribute any course or third-party source materials before public publication.
