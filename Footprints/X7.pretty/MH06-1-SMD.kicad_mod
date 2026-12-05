@@ -63,6 +63,17 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -7.92 -6.97)
+		(end 7.92 7.42)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "d1357757-fff2-40ed-99e9-2f8d29016a0d")
+	)
 	(fp_line
 		(start -7.62 -1.27)
 		(end 7.62 -1.27)

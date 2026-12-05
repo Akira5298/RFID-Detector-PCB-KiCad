@@ -69,6 +69,17 @@
 	)
 	(attr smd)
 	(fp_rect
+		(start -5.05 -5.05)
+		(end 5.05 5.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "48f0f981-c4b9-421a-9b1d-f762dc014dc8")
+	)
+	(fp_rect
 		(start -4.75 -4.75)
 		(end 4.75 4.75)
 		(stroke

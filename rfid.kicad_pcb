@@ -334,6 +334,17 @@
 		(sheetfile "rfid.kicad_sch")
 		(attr smd)
 		(fp_rect
+			(start -5.05 -5.05)
+			(end 5.05 5.05)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill none)
+			(layer "F.CrtYd")
+			(uuid "315fcb50-723e-45a3-9a74-6aa7d1d7c5c6")
+		)
+		(fp_rect
 			(start -4.75 -4.75)
 			(end 4.75 4.75)
 			(stroke
@@ -736,6 +747,17 @@
 		(sheetname "Root")
 		(sheetfile "rfid.kicad_sch")
 		(attr through_hole)
+		(fp_rect
+			(start -25.15 -13.8)
+			(end 25.15 12.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill none)
+			(layer "F.CrtYd")
+			(uuid "ef3000fa-3d22-42d3-87c8-c89550563f08")
+		)
 		(fp_rect
 			(start -24.85 -12.65)
 			(end 24.85 12.65)
@@ -3426,6 +3448,17 @@
 		(path "/2828ecfa-d0c3-42fb-83ca-38d9754b5dfc")
 		(sheetname "Root")
 		(sheetfile "rfid.kicad_sch")
+		(fp_rect
+			(start -7.92 -7.42)
+			(end 7.92 6.97)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill none)
+			(layer "B.CrtYd")
+			(uuid "f7d3fa72-3fe7-4f89-b530-b8cd69bbb291")
+		)
 		(fp_line
 			(start 7.62 -1.27)
 			(end 7.62 1.27)
